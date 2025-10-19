@@ -1,0 +1,32 @@
+#version: '3.9'
+#
+#services:
+#  web:
+#    build: .
+#    container_name: flask_app
+#    ports:
+#      - "5000:5000"
+#    environment:
+#      - FLASK_APP=app
+#      - FLASK_ENV=development
+#      - DB_HOST=db
+#      - DB_USER=root
+#      - DB_PASSWORD=root
+#      - DB_NAME=footballdb
+#    depends_on:
+#      - db
+#
+#  db:
+#    image: mysql:8.0
+#    container_name: mysql_db
+#    restart: always
+#    environment:
+#      MYSQL_ROOT_PASSWORD: root
+#      MYSQL_DATABASE: footballdb
+#    ports:
+#      - "3307:3306"
+#    volumes:
+#      - mysql_data:/var/lib/mysql
+#
+#volumes:
+#  mysql_data:
